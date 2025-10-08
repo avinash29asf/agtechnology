@@ -1,0 +1,100 @@
+<!-- contact.html -->
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact - A G Technologies</title>
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --white:#ffffff;
+      --orange:#ff6a00;
+      --muted:#dcdcdc;
+      --glass: rgba(255,255,255,0.06);
+      --maxw:1100px;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--white)}
+    header{position:fixed;left:0;right:0;top:0;padding:14px 18px;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.2));backdrop-filter:blur(4px);display:flex;justify-content:space-between;align-items:center;z-index:40}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--orange),#ff9000);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--bg)}
+    .brand h1{font-size:18px;margin:0}
+    .header-menu{width:40px;height:40px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;cursor:pointer}
+    .dots{width:6px;height:6px;background:var(--bg);border-radius:50%;box-shadow:0 10px 0 var(--bg),0 -10px 0 var(--bg)}
+    .menu-links{position:absolute;top:60px;right:18px;background:var(--bg);border-radius:10px;padding:12px;display:none;flex-direction:column;gap:10px;box-shadow:0 10px 24px rgba(0,0,0,0.7);z-index:50}
+    .menu-links a{color:var(--white);text-decoration:none;font-weight:600}
+    .menu-links a:hover{color:var(--orange)}
+
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px;margin-top:80px}
+    h2{font-size:28px;margin-bottom:24px}
+    .contact-grid{display:grid;gap:18px}
+    .contact-item{margin-bottom:14px}
+    label{display:block;margin-bottom:6px;font-size:13px;color:var(--muted)}
+    input,textarea{width:100%;padding:10px;border-radius:8px;border:none;background:var(--glass);color:var(--white)}
+    input:focus,textarea:focus{outline:2px solid var(--orange)}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--orange);color:var(--bg);text-decoration:none;font-weight:600;margin-top:12px;border:none;cursor:pointer}
+    footer{margin:40px 0 20px;color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">AG</div>
+    <div>
+      <h1>A G Technologies</h1>
+      <div style="font-size:12px;color:var(--muted)">Computer Sales • Repair • Services</div>
+    </div>
+  </div>
+  <div class="header-menu" onclick="toggleMenu()">
+    <div class="dots"></div>
+  </div>
+  <div class="menu-links" id="menuLinks">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+<main class="container">
+  <h2>Contact Us</h2>
+  <div class="contact-grid">
+    <div class="contact-item">
+      <label>Phone</label>
+      <div>9209255773</div>
+    </div>
+    <div class="contact-item">
+      <label>Email</label>
+      <div>maitrixerox@gmail.com</div>
+    </div>
+    <div class="contact-item">
+      <label>Address</label>
+      <div>Bhosari Alandi Rd, near Morya Hospital, Shastri Chowk, Ram Nagar, Bhosari, Pimpri‑Chinchwad, Maharashtra 411039</div>
+    </div>
+    <div class="contact-item">
+      <label for="name">Name</label>
+      <input type="text" id="name" placeholder="Your Name">
+    </div>
+    <div class="contact-item">
+      <label for="email">Email</label>
+      <input type="email" id="email" placeholder="Your Email">
+    </div>
+    <div class="contact-item">
+      <label for="message">Message</label>
+      <textarea id="message" rows="5" placeholder="Your Message"></textarea>
+    </div>
+    <button class="btn">Send Message</button>
+  </div>
+</main>
+<footer>
+  © A G Technologies — Bhosari • Phone: 9209255773 • Email: maitrixerox@gmail.com
+</footer>
+<script>
+function toggleMenu(){
+  const menu = document.getElementById('menuLinks');
+  menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+</body>
+</html>

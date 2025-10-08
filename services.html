@@ -1,0 +1,89 @@
+<!-- services.html - Full Professional Services Page -->
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Services - A G Technologies</title>
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --white:#ffffff;
+      --orange:#ff6a00;
+      --muted:#dcdcdc;
+      --glass: rgba(255,255,255,0.06);
+      --maxw:1200px;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--white)}
+    header{position:fixed;left:0;right:0;top:0;padding:14px 18px;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.2));backdrop-filter:blur(4px);display:flex;justify-content:space-between;align-items:center;z-index:40}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--orange),#ff9000);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--bg)}
+    .brand h1{font-size:18px;margin:0}
+    .header-menu{width:40px;height:40px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;cursor:pointer}
+    .dots{width:6px;height:6px;background:var(--bg);border-radius:50%;box-shadow:0 10px 0 var(--bg),0 -10px 0 var(--bg)}
+    .menu-links{position:absolute;top:60px;right:18px;background:var(--bg);border-radius:10px;padding:12px;display:none;flex-direction:column;gap:10px;box-shadow:0 10px 24px rgba(0,0,0,0.7);z-index:50}
+    .menu-links a{color:var(--white);text-decoration:none;font-weight:600}
+    .menu-links a:hover{color:var(--orange)}
+
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px;margin-top:80px}
+    h2{font-size:28px;margin-bottom:24px}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:40px}
+    .card{background:var(--glass);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6);transition:transform .35s,box-shadow .35s}
+    .card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,0.7)}
+    .card img{width:100%;border-radius:8px;margin-bottom:8px}
+    .card .title{font-size:16px;color:var(--orange);margin-bottom:6px;font-weight:600}
+    .card .desc{font-size:14px;color:var(--white)}
+    footer{margin:40px 0 20px;color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">AG</div>
+    <div>
+      <h1>A G Technologies</h1>
+      <div style="font-size:12px;color:var(--muted)">Computer Sales • Repair • Services</div>
+    </div>
+  </div>
+  <div class="header-menu" onclick="toggleMenu()">
+    <div class="dots"></div>
+  </div>
+  <div class="menu-links" id="menuLinks">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+<main class="container">
+
+  <h2>Our Services</h2>
+  <div class="cards">
+    <div class="card"><img src="images/computer repair.jpg" alt="Computer Repair"><div class="title">Computer Repair</div><div class="desc">Hardware and software troubleshooting for desktops.</div></div>
+    <div class="card"><img src="images/laptop repair.jpg" alt="Laptop Repair"><div class="title">Laptop Repair</div><div class="desc">Fixing laptops including Dell, HP, Lenovo, Asus, Acer.</div></div>
+    <div class="card"><img src="images/printer repair.jpg" alt="Printer Repair"><div class="title">Printer Repair</div><div class="desc">All printer brands repair, installation and maintenance.</div></div>
+    <div class="card"><img src="images/camera installation.jpg" alt="Camera Installation"><div class="title">Camera Installation</div><div class="desc">Setup and install security cameras for homes and offices.</div></div>
+    <div class="card"><img src="images/virus.jpg" alt="Virus Removal"><div class="title">Virus & Spyware Removal</div><div class="desc">Complete virus, malware, and spyware removal services.</div></div>
+    <div class="card"><img src="images/troubleshooting.jpg" alt="Troubleshooting"><div class="title">Troubleshooting / Repair</div><div class="desc">Solve hardware and software issues quickly and efficiently.</div></div>
+    <div class="card"><img src="images/tuning.jpg" alt="Computer Tune-Up"><div class="title">Computer Tune-Up</div><div class="desc">Optimize computer performance and clean unnecessary files.</div></div>
+    <div class="card"><img src="images/hardware upgrade.jpg" alt="Hardware Upgrades"><div class="title">Hardware Upgrades</div><div class="desc">Upgrade RAM, HDD/SSD, graphics cards, and other components.</div></div>
+    <div class="card"><img src="images/software installation.jpg"Software Installation"><div class="title">Hardware & Software Installation</div><div class="desc">Install and configure all necessary software and hardware.</div></div>
+    <div class="card"><img src="images/network  setup.jpg" alt="Network Setup"><div class="title">Network Setup</div><div class="desc">Setup LAN, WiFi, and networking devices for home and office.</div></div>
+    <div class="card"><img src="images/network design.jpg" alt="Network Design"><div class="title">Network Design</div><div class="desc">Plan and design efficient network solutions for businesses.</div></div>
+    <div class="card"><img src="images/replacement.jpg" alt="Hardware Replacement"><div class="title">Hardware Replacement</div><div class="desc">Replace faulty hardware parts with genuine components.</div></div>
+  </div>
+
+</main>
+<footer>
+  © A G Technologies — Bhosari • Phone: 9209255773 • Email: maitrixerox@gmail.com
+</footer>
+<script>
+function toggleMenu(){
+  const menu = document.getElementById('menuLinks');
+  menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+</body>
+</html>

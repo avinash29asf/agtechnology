@@ -1,0 +1,115 @@
+<!-- products.html - Full Professional Catalogue -->
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products - A G Technologies</title>
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --white:#ffffff;
+      --orange:#ff6a00;
+      --muted:#dcdcdc;
+      --glass: rgba(255,255,255,0.06);
+      --maxw:1200px;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--bg);color:var(--white)}
+    header{position:fixed;left:0;right:0;top:0;padding:14px 18px;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.2));backdrop-filter:blur(4px);display:flex;justify-content:space-between;align-items:center;z-index:40}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--orange),#ff9000);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--bg)}
+    .brand h1{font-size:18px;margin:0}
+    .header-menu{width:40px;height:40px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;cursor:pointer}
+    .dots{width:6px;height:6px;background:var(--bg);border-radius:50%;box-shadow:0 10px 0 var(--bg),0 -10px 0 var(--bg)}
+    .menu-links{position:absolute;top:60px;right:18px;background:var(--bg);border-radius:10px;padding:12px;display:none;flex-direction:column;gap:10px;box-shadow:0 10px 24px rgba(0,0,0,0.7);z-index:50}
+    .menu-links a{color:var(--white);text-decoration:none;font-weight:600}
+    .menu-links a:hover{color:var(--orange)}
+
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px;margin-top:80px}
+    h2{font-size:28px;margin-bottom:24px}
+    h3{font-size:22px;margin-bottom:16px;color:var(--orange)}
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-bottom:40px}
+    .card{background:var(--glass);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6);transition:transform .35s,box-shadow .35s}
+    .card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,0.7)}
+    .card img{width:100%;border-radius:8px;margin-bottom:8px}
+    .card .brand{font-size:14px;color:var(--muted);margin-bottom:6px}
+    .card .desc{font-size:14px;color:var(--white)}
+    footer{margin:40px 0 20px;color:var(--muted);text-align:center}
+  </style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <div class="logo">AG</div>
+    <div>
+      <h1>A G Technologies</h1>
+      <div style="font-size:12px;color:var(--muted)">Computer Sales • Repair • Services</div>
+    </div>
+  </div>
+  <div class="header-menu" onclick="toggleMenu()">
+    <div class="dots"></div>
+  </div>
+  <div class="menu-links" id="menuLinks">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+<main class="container">
+
+  <h2>Laptops</h2>
+  <div class="cards">
+    <div class="card"><img src="images/dell laptop.jpg" alt="Dell Laptop"><div class="brand">Dell</div><div class="desc">Dell Inspiron 15, 16GB RAM, 512GB SSD</div></div>
+    <div class="card"><img src="images/hp laptop.jpg" alt="HP Laptop"><div class="brand">HP</div><div class="desc">HP Pavilion, 16GB RAM, 1TB SSD</div></div>
+    <div class="card"><img src="images/lenovo laptop.jpg " alt="Lenovo Laptop"><div class="brand">Lenovo</div><div class="desc">Lenovo ThinkPad, 16GB RAM, 512GB SSD</div></div>
+    <div class="card"><img src="images/asus laptop.jpg" alt="Asus Laptop"><div class="brand">Asus</div><div class="desc">Asus ROG, 32GB RAM, 1TB SSD</div></div>
+    <div class="card"><img src="images/acer laptop.jpg" alt="Acer Laptop"><div class="brand">Acer</div><div class="desc">Acer Aspire, 16GB RAM, 512GB SSD</div></div>
+  </div>
+
+  <h2>Computers</h2>
+  <div class="cards">
+    <div class="card"><img src="images/dell computer.jpg" alt="Dell Computer"><div class="brand">Dell</div><div class="desc">Dell Optiplex Desktop, 16GB RAM, 1TB HDD</div></div>
+    <div class="card"><img src="images/hp computer.jpg" alt="HP Computer"><div class="brand">HP</div><div class="desc">HP EliteDesk, 16GB RAM, 512GB SSD</div></div>
+    <div class="card"><img src="images/lenovo computer.jpg" alt="Lenovo Computer"><div class="brand">Lenovo</div><div class="desc">Lenovo IdeaCentre, 16GB RAM, 1TB HDD</div></div>
+    
+  </div>
+
+  <h2>Printers</h2>
+  <div class="cards">
+    <div class="card"><img src="images/hp printer.jpg" alt="HP Printer"><div class="brand">HP</div><div class="desc">HP LaserJet Pro, Monochrome, Wireless</div></div>
+    <div class="card"><img src="images/epson printer.jpg" alt="Epson Printer"><div class="brand">Epson</div><div class="desc">Epson EcoTank, Color, Wireless</div></div>
+    <div class="card"><img src="images/canon printer.jpg" alt="Canon Printer"><div class="brand">Canon</div><div class="desc">Canon Pixma, Color, Wireless</div></div>
+  </div>
+
+  <h2>Computer Accessories</h2>
+  <div class="cards">
+    <div class="card"><img src="images/keyboard.jpg" alt="Keyboard"><div class="brand">Generic</div><div class="desc">Mechanical Keyboard, USB</div></div>
+    <div class="card"><img src="images/mouse.jpg" alt="Mouse"><div class="brand">Generic</div><div class="desc">Wireless Mouse, Optical</div></div>
+    <div class="card"><img src="images/moniter.jpg" alt="Monitor"><div class="brand">Generic</div><div class="desc">24 inch LED Monitor, Full HD</div></div>
+    <div class="card"><img src="images/speaket.jpg" alt="Speakers"><div class="brand">Generic</div><div class="desc">USB Computer Speakers, Stereo</div></div>
+    <div class="card"><img src="images/ups.jpg" alt="UPS"><div class="brand">Generic</div><div class="desc">Uninterruptible Power Supply, 600VA</div></div>
+  </div>
+
+  <h2>Laptop Accessories</h2>
+  <div class="cards">
+   
+    <div class="card"><img src="images/charger.jpg" alt="Laptop Charger"><div class="brand">Generic</div><div class="desc">Universal Laptop Charger, 65W</div></div>
+    <div class="card"><img src="images/laptop mouse.jpg" alt="Laptop Mouse"><div class="brand">Generic</div><div class="desc">Wireless Laptop Mouse, Optical</div></div>
+    <div class="card"><img src="images/cooling.jpg" alt="Laptop Cooling Pad"><div class="brand">Generic</div><div class="desc">Laptop Cooling Pad with Fans</div></div>
+  </div>
+
+</main>
+<footer>
+  © A G Technologies — Bhosari • Phone: 9209255773 • Email: maitrixerox@gmail.com
+</footer>
+<script>
+function toggleMenu(){
+  const menu = document.getElementById('menuLinks');
+  menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+</body>
+</html>

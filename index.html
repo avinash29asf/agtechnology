@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="mr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>A G Technologies</title>
+  <meta name="description" content="A G Technologies — Computer sales & repair | Bhosari, Pimpri-Chinchwad" />
+  <style>
+    :root{
+      --bg:#0b0b0b;
+      --white:#ffffff;
+      --orange:#ff6a00;
+      --muted:#dcdcdc;
+      --glass: rgba(255,255,255,0.06);
+      --maxw:1100px;
+      font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    }
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;background:var(--bg);color:var(--white)}
+    .container{max-width:var(--maxw);margin:0 auto;padding:24px}
+
+    /* Header */
+    header{position:fixed;left:0;right:0;top:0;padding:14px 18px;background:linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.2));backdrop-filter:blur(4px);z-index:40;display:flex;justify-content:space-between;align-items:center}
+    .brand{display:flex;align-items:center;gap:12px}
+    .logo{width:44px;height:44px;border-radius:10px;background:linear-gradient(135deg,var(--orange),#ff9000);display:flex;align-items:center;justify-content:center;font-weight:700;color:var(--bg)}
+    .brand h1{font-size:18px;margin:0}
+    .header-menu{width:40px;height:40px;border-radius:50%;background:var(--orange);display:flex;align-items:center;justify-content:center;cursor:pointer}
+    .dots{width:6px;height:6px;background:var(--bg);border-radius:50%;box-shadow:0 10px 0 var(--bg),0 -10px 0 var(--bg)}
+    .menu-links{position:absolute;top:60px;right:18px;background:var(--bg);border-radius:10px;padding:12px;display:none;flex-direction:column;gap:10px;box-shadow:0 10px 24px rgba(0,0,0,0.7);z-index:50}
+    .menu-links a{color:var(--white);text-decoration:none;font-weight:600}
+    .menu-links a:hover{color:var(--orange)}
+
+    /* Hero */
+    .hero{min-height:60vh;display:grid;align-items:center;padding-top:80px}
+    .hero-inner{display:grid;grid-template-columns:1fr;gap:22px}
+    .heading{font-size:34px;line-height:1.05;margin:0}
+    .sub{color:var(--muted);font-size:15px;margin-top:6px}
+    .cta{margin-top:12px}
+    .btn{display:inline-block;padding:10px 16px;border-radius:8px;background:var(--orange);color:var(--bg);text-decoration:none;font-weight:600}
+
+    /* Cards */
+    .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin-top:28px}
+    .card{background:var(--glass);padding:18px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.6);transition:transform .35s,box-shadow .35s}
+    .card:hover{transform:translateY(-6px);box-shadow:0 14px 30px rgba(0,0,0,0.7)}
+    .card h3{margin:0 0 8px 0}
+    .card p{margin:0;color:var(--muted)}
+    .card img{width:100%;border-radius:8px;margin-bottom:8px}
+
+    /* Contact section */
+    .contact{margin-top:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px}
+    .contact-grid{display:grid;grid-template-columns:1fr;gap:12px}
+    .contact-item{display:flex;flex-direction:column}
+    .label{font-size:13px;color:var(--muted);margin-bottom:6px}
+    .value{font-weight:600}
+
+    /* Section headings */
+    .section-heading{font-size:26px;margin:24px 0 12px 0;color:var(--orange)}
+
+    footer{margin:40px 0 20px;color:var(--muted);text-align:center}
+
+    @media(min-width:700px){
+      .hero-inner{grid-template-columns:1fr 420px;align-items:center}
+      .heading{font-size:44px}
+      .contact-grid{grid-template-columns:1fr}
+    }
+
+    /* Animations */
+    .fade-up{opacity:0;transform:translateY(8px);animation:fadeUp .8s ease forwards}
+    .delay-1{animation-delay:.12s}
+    .delay-2{animation-delay:.24s}
+    .delay-3{animation-delay:.36s}
+    @keyframes fadeUp{to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <div class="logo">AG</div>
+    <div>
+      <h1>A G Technologies</h1>
+      <div style="font-size:12px;color:var(--muted)">Computer Sales • Repair • Services</div>
+    </div>
+  </div>
+  <div class="header-menu" onclick="toggleMenu()">
+    <div class="dots"></div>
+  </div>
+  <div class="menu-links" id="menuLinks">
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="products.html">Products</a>
+    <a href="contact.html">Contact</a>
+  </div>
+</header>
+
+<main class="container">
+  <section id="home" class="hero">
+    <div class="hero-inner">
+      <div>
+        <h2 class="heading fade-up delay-1">A G Technologies — Trusted Computer Service in Bhosari</h2>
+        <p class="sub fade-up delay-2">We provide sales, repairs and maintenance for Desktops, Laptops, Printers and Networking. Fast service, honest pricing and reliable support.</p>
+        <div class="cta fade-up delay-3">
+          <a class="btn" href="contact.html">Contact Now</a>
+        </div>
+      </div>
+      <aside>
+        <div class="contact fade-up delay-1">
+          <h3 style="margin-top:0">Contact Details</h3>
+          <div class="contact-grid">
+            <div class="contact-item">
+              <div class="label">Phone</div>
+              <div class="value"><a href="tel:+919209255773" style="color:var(--white);text-decoration:none">9209255773</a></div>
+            </div>
+            <div class="contact-item">
+              <div class="label">Email</div>
+              <div class="value"><a href="mailto:maitrixerox@gmail.com" style="color:var(--white);text-decoration:none">maitrixerox@gmail.com</a></div>
+            </div>
+            <div class="contact-item">
+              <div class="label">Address</div>
+              <div class="value">Bhosari Alandi Rd, near Morya Hospital, Shastri Chowk, Ram Nagar, Bhosari, Pimpri‑Chinchwad, Maharashtra 411039</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-heading">Our Services</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/computer.jpg" alt="Computer Repair">
+        <h3>Computer Repair</h3>
+        <p>Hardware repairs, diagnostics, OS reinstall, performance tuning.</p>
+      </div>
+      <div class="card">
+        <img src="images/laptop.jpg" alt="Laptop Repair">
+        <h3>Laptop Repair</h3>
+        <p>Screen, keyboard, battery replacement and software optimization.</p>
+      </div>
+      <div class="card">
+        <img src="images/printer.jpg" alt="Printer Service">
+        <h3>Printer Service</h3>
+        <p>Installation, alignment, ink/toner replacement and troubleshooting.</p>
+      </div>
+      <div class="card">
+        <img src="images/camera.jpg" alt="Camera Installation">
+        <h3>Camera Installation</h3>
+        <p>Setup and install security cameras for homes and offices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-heading">Our Products</h2>
+    <div class="cards">
+      <div class="card">
+        <img src="images/dell laptop.jpg" alt="Dell Laptop">
+        <h3>Dell Laptops</h3>
+        <p>High performance laptops for office and home use.</p>
+      </div>
+      <div class="card">
+        <img src="images/hp laptop.jpg" alt="HP Laptop">
+        <h3>HP Laptops</h3>
+        <p>Reliable laptops and accessories for daily use.</p>
+      </div>
+      <div class="card">
+        <img src="images/lenovo laptop.jpg" alt="Lenovo Laptop">
+        <h3>Lenovo Laptops</h3>
+        <p>Durable laptops for professional and personal needs.</p>
+      </div>
+      <div class="card">
+        <img src="images/acer laptop.jpg" alt="Acer Laptop">
+        <h3>Acer Laptops</h3>
+        <p>Affordable and efficient laptops for all users.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © A G Technologies — Bhosari • Phone: 9209255773 • Email: maitrixerox@gmail.com
+  </footer>
+</main>
+
+<script>
+function toggleMenu(){
+  const menu = document.getElementById('menuLinks');
+  menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+}
+</script>
+
+</body>
+</html>
